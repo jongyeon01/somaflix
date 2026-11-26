@@ -27,7 +27,9 @@ const Home = () => {
         </ul>
       </section>
 
-      <footer>Hello World!</footer>
+      <footer>
+        <p>Ⓒ SomaFlix</p>
+      </footer>
     </main>
   );
 };
