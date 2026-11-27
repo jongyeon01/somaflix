@@ -13,6 +13,8 @@ const Home = () => {
       </form>
 
       <section>
+        <h2>검색 결과</h2>
+
         <ul>
           <li>
             <article>
