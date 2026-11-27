@@ -22,7 +22,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="ko" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
       <body className="min-h-full flex flex-col">
-        <header>
+        <header className="flex flex-row">
           <h1>SomaFlix</h1>
           <nav>
             <Link href="/bookmark">bookmark</Link>

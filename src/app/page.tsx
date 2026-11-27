@@ -2,20 +2,20 @@ import Image from "next/image";
 
 const Home = () => {
   return (
-    <main>
+    <main className="flex-1 flex flex-col justify-center gap-8">
       <h1>영화 검색</h1>
 
       <form>
-        <label htmlFor="검색">
-          <input type="text" />
+        <label htmlFor="검색" className="mr-2">
+          <input type="text" className="border-4" />
         </label>
         <button>검색</button>
       </form>
 
-      <section>
+      <section className="flex flex-col gap-4">
         <h2>검색 결과</h2>
 
-        <ul>
+        <ul className="flex flex-row wrap">
           <li>
             <article>
               <Image src="/mock-image.jpeg" alt="a" width={300} height={400} />
