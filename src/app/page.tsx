@@ -1,14 +1,8 @@
 import Image from "next/image";
-import Link from "next/link";
 
 const Home = () => {
   return (
     <main>
-      <header>
-        <h1>SomaFlix</h1>
-        <Link href="/bookmark">bookmark</Link>
-      </header>
-
       <section>
         <input type="text" />
         <button>검색</button>
@@ -26,10 +20,6 @@ const Home = () => {
           </li>
         </ul>
       </section>
-
-      <footer>
-        <p>Ⓒ SomaFlix</p>
-      </footer>
     </main>
   );
 };
