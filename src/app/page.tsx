@@ -3,10 +3,14 @@ import Image from "next/image";
 const Home = () => {
   return (
     <main>
-      <section>
-        <input type="text" />
+      <h1>영화 검색</h1>
+
+      <form>
+        <label htmlFor="검색">
+          <input type="text" />
+        </label>
         <button>검색</button>
-      </section>
+      </form>
 
       <section>
         <ul>
