@@ -23,6 +23,8 @@ const MovieSearchBar = () => {
     }
   }
 
+  console.log(movies);
+
   return (
     <div>
       <form onSubmit={handleSubmit}>
